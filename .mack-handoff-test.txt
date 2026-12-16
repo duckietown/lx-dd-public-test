@@ -1,0 +1,1 @@
+Temporary text-only fixture for the Mack review handoff test. Do not merge.
