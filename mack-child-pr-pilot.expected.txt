@@ -1,1 +1,1 @@
-expected: typpo
+expected: typo
